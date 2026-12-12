@@ -1,0 +1,11 @@
+﻿Project: RecruitFlow
+Assessment: Frigga Cloud Software Developer Intern
+Date: 2026-12-12 14:06:27
+Node.js: v26.15.0
+npm: 11.21.3
+Git: git version 2.56.0.windows.4
+VS Code: 1.149.0
+Code0: frigga.code0@2.3.2
+MongoDB Shell: 2.14.4
+Database Ping: { ok: 1 }
+Workspace: D:\Sunil-Resume-Projects\Code0-Software-Developer-Assessment
